@@ -14,9 +14,9 @@
 
 ### [`RuleElement`](RuleElement)
 
-1.  [`Operator`](Operator)
-1.  [`Proposition`](Proposition)
-1.  [`Variable`](Variable)
+1.  [`Operator`](Operators)
+1.  [`Proposition`](Propositions)
+1.  [`Variable`](Variables)
     1.  [`ArrayVariable`](ArrayVariable)
     1.  [`DateVariable`](DateVariable)
     1.  [`ErrorVariable`](ErrorVariable)
