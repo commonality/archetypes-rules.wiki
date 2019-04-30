@@ -1,5 +1,3 @@
-# Pre-release Test Instructions
-
 > The last step in a Pull Request is to verify that a new **feat**ure or defect **fix** really works. :smile:
 
 ## How to create a _local_ Node.js distribution (package) and test it
