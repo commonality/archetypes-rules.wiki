@@ -17,7 +17,9 @@ We explicitly declare Propositions in **archetypes-rules**:
 ```js
 const { Proposition } = require('archetypes-rules')
 
-const proposition = new Proposition('socrates-is-human', true)
+const proposition = new Proposition(
+  'socrates-is-human',
+  true)
 
 console.log(proposition.toString())
 // =>
@@ -34,7 +36,7 @@ console.log(JSON.stringify(proposition, null, '  '))
 
 ## How to evaluate Propositions
 
-### Local AND
+### Logical AND
 
 **archetypes-rules** would express the following source code...
 
