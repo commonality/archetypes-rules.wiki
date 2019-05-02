@@ -32,6 +32,12 @@ npm i /path/to/your/local/npm/pack/distribution.tgz
     npm install && npm rebuild
     ```
 
+1.  **Remove any old builds**
+
+    ```shell
+    rm -rf *.tgz
+    ```
+
 1.  "Build" it (we're really running `rollupjs` to create a minified distribution that only includes `production` dedependencies).
 
     ```shell
@@ -47,8 +53,8 @@ npm i /path/to/your/local/npm/pack/distribution.tgz
 1.  **Copy** the full path to the packaged module
 
     ```shell
-    # If you're not working on a Mac, leave out the "| pbcopy"
-    echo "$(pwd)/archetypes-rules-0.0.0.tgz" | pbcopy
+    # This works on MacOS (bash); dunno about PowerShell
+    echo "$(pwd)/$(ls *.tgz)" | pbcopy
     ```
 
 1.  **Create another directory** somewhere else on your hard-drive:
