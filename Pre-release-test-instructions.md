@@ -12,7 +12,7 @@ Artifact repositories like NPM and JFrog ("OneArtifactory") store the Node.js di
 npm i /path/to/your/local/npm/pack/distribution.tgz
 ```
 
-## Verifying a Node.js distribution locally, step-by-step
+## Step-by-step: how to verify a _local_ Node.js distribution
 
 > <img alt="Terminal" height="50" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/terminal.svg" width="50" valign="bottom"> **Run the following instructions in a Terminal (command-line interface).**
 
