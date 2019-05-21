@@ -19,7 +19,8 @@ npm i /path/to/your/local/npm/pack/distribution.tgz
 1.  **Clone the repo**
 
     ```shell
-    git clone https://github.com/commonality/archetypes-rules.git && cd archetypes-rules/
+    git clone https://github.com/commonality/archetypes-rules.git
+    cd archetypes-rules/
     ```
 
 1.  **Checkout the topic branch you want to test**.
