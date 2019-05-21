@@ -44,7 +44,7 @@ npm i /path/to/your/local/npm/pack/distribution.tgz
     ```shell
     Package location:
 
-    /p/a/t/h/archetypes-rules/archetypes-rules-1.1.0.tgz
+    /path/to/local/repo/archetypes-rules/archetypes-rules-1.1.0.tgz
     ```
 
     ---
