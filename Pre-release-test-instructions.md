@@ -165,10 +165,10 @@ npm i /path/to/your/local/npm/pack/distribution.tgz
     mkdir -p /path/to/temp/test/directory/ && cd $_
     ```
 
-1.  **Initialize with npm** (the <kbd>-y</kbd> argument accepts all defaults):
+1.  **Initialize with npm** (the <kbd>--yes</kbd> argument accepts all defaults):
 
     ```shell
-    npm init -y
+    npm init --yes
     ```
 
 1.  **Install your local package** with npm
