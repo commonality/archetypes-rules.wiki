@@ -1,4 +1,4 @@
-> The last step in a Pull Request is to verify that a new **feat**ure or defect **fix** really works. :smile:
+> <img alt="Package" height="70" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/package.svg" width="70" valign="bottom"> The last step in a Pull Request is to verify that a new **feat**ure or defect **fix** really works. :smile:
 
 ## How to create a _local_ Node.js distribution (package) and test it
 
