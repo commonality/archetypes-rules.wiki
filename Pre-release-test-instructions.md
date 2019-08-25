@@ -113,7 +113,11 @@ npm i /path/to/your/local/npm/pack/distribution.tgz
 1. Import/`require` the **archetypes-rules** module
 
     ```shell
+    # version <= 1.2.0
     const archetypesRules = require('archetypes-rules')
+
+    # version >= 2.x
+    const rules = require('@archetypes/rules')
     ```
 
 1. Try stuff out!
