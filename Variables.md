@@ -9,7 +9,7 @@ const MEANING_OF_LIFE = 42
 Using **archetypes-rules**, we could express `MEANING_OF_LIFE` like this:
 
 ```js
-const { ruleElementFactory } = require('archetypes-rules')
+import { ruleElementFactory } from 'archetypes-rules'
 
 const variable = ruleElementFactory.create('MEANING_OF_LIFE', 42)
 
@@ -26,10 +26,8 @@ console.log(JSON.stringify(variable, null, '  '))
 // }
 ```
 
-> ![Important point][octicon-info] **Data-type inference**
+> ![IMPORTANT]
 >
 > **archetypes-rules** `ruleElementFactory` can infer the data-type
 > of a value, so it's a good idea to use it whenever you load "raw"
 > data.
-
-[octicon-info]: https://cdnjs.cloudflare.com/ajax/libs/octicons/8.3.0/svg/info.svg
