@@ -17,17 +17,19 @@ console.log(variable.toString())
 // =>
 // NumberVariable name = MEANING_OF_LIFE, value = 42
 
-console.log(JSON.stringify(variable, null, '  '))
-// =>
-// {
-//   "name": "MEANING_OF_LIFE",
-//   "type": "archetypes.rules.NumberVariable",
-//   "value": 42
-// }
+const INDENT = 2
+console.log(JSON.stringify(variable, undefined, INDENT))
+/* =>
+{
+  "name": "MEANING_OF_LIFE",
+  "type": "archetypes.rules.NumberVariable",
+  "value": 42
+}
+*/
 ```
 
-> ![IMPORTANT]
+> [!TIP]
 >
-> **archetypes-rules** `ruleElementFactory` can infer the data-type
+> `ruleElementFactory` can infer the data-type
 > of a value, so it's a good idea to use it whenever you load "raw"
 > data.
