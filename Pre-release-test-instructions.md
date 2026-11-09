@@ -1,4 +1,12 @@
-> <img alt="Package" height="70" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/package.svg" width="70" valign="bottom"> The last step in a Pull Request is to verify that a new **feat**ure or defect **fix** really works. :smile:
+<div align="center">
+
+<img alt="Package" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/package.svg" width="200" height="200"> 
+
+</div>
+
+> [!IMPORTANT]
+>
+> The last step in a Pull Request is to verify that a new **feat**ure or defect **fix** really works.
 
 ## How to create a _local_ Node.js distribution (package) and test it
 
@@ -14,6 +22,7 @@ npm i /path/to/your/local/npm/pack/distribution.tgz
 
 ## Step-by-step: how to verify a _local_ Node.js distribution
 
+> [!TIP]
 > <img alt="Terminal" height="50" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/8.5.0/svg/terminal.svg" width="50" valign="bottom"> **Run the following instructions in a Terminal (command-line interface).**
 
 1.  **Clone the repo**
@@ -112,12 +121,9 @@ npm i /path/to/your/local/npm/pack/distribution.tgz
 
 1. Import/`require` the **archetypes-rules** module
 
-    ```shell
-    # version <= 1.2.0
-    const archetypesRules = require('archetypes-rules')
-
-    # version >= 2.x
-    const rules = require('@archetypes/rules')
+    ```javascript
+    import { archetypes } = from 'archetypes-rules'
+    console.log(archetypes)
     ```
 
 1. Try stuff out!
