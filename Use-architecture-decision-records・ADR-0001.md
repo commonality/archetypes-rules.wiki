@@ -1,4 +1,4 @@
-# Architecture Decision Record: Use <abbr title="Architecture Decision Record">ADR</abbr>s
+# Use <abbr title="Architecture Decision Record">ADR</abbr>s
 
 [![Decided on][octicon-calendar]][adr-0001] <time
 datetime="2019-03-08">2019-03-08</time>
