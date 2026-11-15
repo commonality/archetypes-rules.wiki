@@ -29,9 +29,9 @@ Node.js CLI client.
 
 <!-- ⛔️ Link references ⛔️  -->
 
-[adr-0001]: adr/adr-0001-architecture-decision-record-use-adrs.md
+[adr-0001]: adr-0001-architecture-decision-record-use-adrs.md
 
-[adr-0002]: adr/adr-0002-architecture-decision-record-modular-design.md
+[adr-0002]: adr-0002-architecture-decision-record-modular-design.md
 
 <!-- Do not remove this line or anything under it. -->
 
