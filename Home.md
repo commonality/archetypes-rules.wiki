@@ -2,7 +2,7 @@
 
 > **archetypes-rules** features by public API.
 
-<img alt="archetypes-rules-logo" width="320" height="160" src="https://github.com/commonality/archetypes-rules/raw/master/docs/img/logos/logo.png">
+[![@commonalities/archetypes-rules][logo]](./)
 
 ### [`Rule`](Rule)
 
@@ -56,6 +56,7 @@
 
     > An enumerator, type validator, and type declarator, all in one object.
 
+[logo]: https://github.com/commonality/archetypes-rules/raw/230-feat-intl-variables/docs/img/archetype-rules-logo.svg '@commonalities/archetypes-rules'
 [operators]: Operators
 [propositions]: Propositions
 [variables]: Variables
