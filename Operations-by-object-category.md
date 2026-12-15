@@ -30,29 +30,53 @@ These global functions—functions which are called globally, rather than on an 
 ## 3. [Fundamental objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#fundamental_objects)
 These objects represent fundamental language constructs.
 
-16. [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
+### 3.1. [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
 
 | Predicate | Description |
-|-----------|-------------|
-| isEmpty   |  |
-| isNonEmpty   |  |
-| isPlain   |  |
-| isEmpty   |  |
-| isEmpty   |  |
-| isEmpty   |  |
-| isEmpty   |  |
-| isEmpty   |  |
-| isEmpty   |  |
+|-----------|:------------|
+| `deepEqual(object)`: `Proposition` | Test an object to be deeply equal to the provided object. |
+| `isEmpty()`: `Proposition` | Test whether there are no properties or methods. |
+| `isNonEmpty`: `Proposition` | Test whether any properties or methods exist. |
+| `exactShape<S>(shape)`: `Proposition` | Test an object to match the shape exactly. This means that will fail if it comes across unexpected properties. The shape comparison is deep.<br><br>The shape is an object which describes how the tested object should look like. The keys are the same as the source object and the values are predicates. |
+| `hasAnyKeys(...propertyPath)`: `Proposition` | Test an object to include _any_ of the provided keys. You can use [dot-notation](https://github.com/sindresorhus/dot-prop) in a key to access nested properties. |
+| `hasKeys(...propertyPath)`: `Proposition` | Test an object to include _all_ the provided keys. You can use [dot-notation](https://github.com/sindresorhus/dot-prop) in a key to access nested properties. |
+| `instanceOf(constructor)`: `Proposition` | Test an object to be of a specific instance type. |
+| `partialShape<S>(shape)`: `Proposition` | Test an object to match the shape partially. This means that it ignores unexpected properties. The shape comparison is deep.<br><br>The shape is an object which describes how the tested object should look like. The keys are the same as the source object and the values are predicates. |
 
-1. [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function)
+### 3.2. [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function)
 
-1. [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+...
 
-1. [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)
+### 3.3. [Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
+
+| Predicate | Description |
+|-----------|:------------|
+| `and(proposition)`: `Proposition` | Boolean logical AND is a fundamental operator in Boolean algebra that returns `true` only if both of its operands are `true;` otherwise, the result is `false`. | 
+| `not()`: `Proposition` | Boolean Logical NOT (also known as negation or logical complement) is a unary logical operator that inverts the truth value of its single operand. | 
+| `or(proposition)`: `Proposition` | Boolean logical OR is an operator that returns `true` if at least one of its operands is `true`, and `false` only if both operands are `false`. It is an inclusive operation, meaning it evaluates to `true` even if both inputs are `true`. | 
+| `xor(proposition)`: `Proposition` | Boolean logical XOR (exclusive OR) is a logical operator that returns `true` if and only if exactly one of its two operands is `true`, but not both.  It acts as a _difference detector_, meaning the output is `true` when the inputs have different truth values and `false` when they are identical. | 
+
+### 3.4. [Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol)
+
+...
 
 ## 4. [Error objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#error_objects)
 
 Error objects are a special type of fundamental object. They include the basic [Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error) type, as well as several specialized error types.
+
+| Predicate | Description |
+|-----------|:------------|
+| `messageIncludes(stringVariable)`: `Proposition` |  |
+| `hasKeys(...stringVariable)`: `Proposition`|  |
+| `instanceOf(Function)`: `Proposition` |  | 
+| `isAggregateError()`: `Proposition` |  |
+| `isArgumentError()`: `Proposition` |  |
+| `isRangeError()`: `Proposition` |  |
+| `isReferenceError()`: `Proposition` |  |
+| `isSyntaxError()`: `Proposition` |  |
+| `isSuppressedError()`: `Proposition` |  |
+| `isUriError()`: `Proposition` |  |
+| `isEvalError()`: `Proposition` |  |
 
 20. [Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error)
 1. [AggregateError](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AggregateError)
